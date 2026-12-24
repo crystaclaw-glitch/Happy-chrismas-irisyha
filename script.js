@@ -21,7 +21,7 @@ $('#dim').onclick=$('#cl').onclick=shut;
 // ayam
 let st;$('#bird').onclick=e=>{burst(e.clientX,e.clientY,'❤');$('#say').classList.add('on');clearTimeout(st);st=setTimeout(()=>$('#say').classList.remove('on'),2200)};
 // ucapan
-const WS=["Semoga hatimu hangat sepanjang musim hujan dan dingin ini.","Semoga rezekimu sederas hujan, tapi nggak bikin banjir.","Semoga 2027 jadi tahun yang ramah buat kamu.","Semoga tiap capekmu ada hasilnya.","Semoga kamu selalu punya alasan buat ketawa.","Terima kasih sudah jadi temanku. Beneran."];let wi=Math.floor(Math.random()*WS.length);
+const WS=["Ris, semoga kamu bahagia terus ya", "Ris, jangan sedih sedih terus", "Ris, semangat ya ngejar pendidikannya, u can do it ris i trust u 100%", "Ris, duh apalagi yak", "Ris, semangat ya les nya", "Ris, semoga di 2027 kamu ketemu sama banyakk org yg sayang sm kamu, semoga teman yg dijauhin tuhan di 2026 ini diganti sama teman yg jauhh lebih baik, aminn", "Ris, semoga senyum mu selalu dilindungi tuhan ya", "Ris, semoga aku bisa ngucapin gini lagi di christmas berikutnya ya", "Ris, aku sayang kamu, sebagai teman aku yg paling aku jaga", "Ris, aku mau kamu bahagia terus"];let wi=0;
 $('#pick').onclick=()=>{const c=$('#wc');c.textContent=WS[wi++%WS.length];c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')};
 // memory
 const E=['🎄','🎁','⛄','🔔','⭐','🦌'];let first=null,lock=false,mv=0,ok=0;
